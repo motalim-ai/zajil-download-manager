@@ -100,6 +100,22 @@
 - 🌐 **ساعد في الترجمة**: نصوص الواجهة في [ملفات الترجمة](locales).
 - 📣 **أخبر غيرك عن زاجِل**، وشارك رابط [الموقع](https://zajil.by-wow.com).
 
+## فلسطين أولًا، ثم قضايا المسلمين
+
+زاجِل برنامج عربي أولًا، ولا ينسى أهله. **فلسطين قضيتنا الأولى**: أهلنا في غزة والضفة يواجهون القتل والتهجير والجوع والبرد، والدعم واجب لا ينتظر. إن استطعت فتبرّع، وإن لم تستطع فانشر وادعُ لهم، ولا تتوقف عن الكلام عنهم.
+
+- 🇵🇸 **[الأونروا — نداء غزة الطارئ](https://donate.unrwa.org/int/en/gaza?context_form_id=form_5a33ce9248c908ccc7e16354bc66b2f526125e04_668e965839e7f2.99205623)**: ماء وغذاء ورعاية صحية ومأوى للاجئين الفلسطينيين في غزة، وزكاتها تصل كاملة إلى مستحقيها.
+- 🇵🇸 **[صندوق إغاثة أطفال فلسطين (PCRF)](https://www.pcrf.net/donate)**: علاج وجراحات وإغاثة لأطفال فلسطين، ومنهم أطفال غزة مبتورو الأطراف والأيتام.
+- 🇵🇸 **[العون الطبي للفلسطينيين (MAP)](https://www.map.org.uk/frequently-asked-questions/)**: دعم المستشفيات والفرق الطبية في غزة والضفة ومخيمات اللاجئين في لبنان.
+
+ثم لا ننسى بقية قضايا المسلمين الكبرى في هذا الوقت:
+
+- 🇸🇩 **السودان**: أكبر أزمة نزوح وجوع في العالم اليوم — [نداء الإغاثة الإسلامية للسودان](https://www.islamic-relief.org.uk/where-we-work/country/sudan/).
+- 🇾🇪 **اليمن**: ملايين الأطفال يواجهون الجوع والمرض — [نداء يونيسف لليمن](https://www.unicef.org.uk/donate/yemen/).
+- **الروهينغا**: أكثر من مليون لاجئ في مخيمات بنغلاديش بعد فرارهم من الاضطهاد في ميانمار — [نداء المفوضية للروهينغا](https://donate.unhcr.org/asia/en-as/rohingya-emergency).
+
+هذه روابط خارجية فقط: زاجِل لا يجمع تبرعات، ولا يمرّر أموالًا، ولا يتتبّع من ضغط عليها. تحقّق دائمًا أنك على الموقع الرسمي للجهة قبل أن تتبرّع.
+
 ## ما لن يفعله زاجِل
 
 - لن يتجاوز أي حماية للمحتوى (DRM).
@@ -216,6 +232,22 @@ You can also help for free:
 - 🐞 **Report a problem** or suggest an idea in [Issues](https://github.com/motalim-ai/zajil-download-manager/issues), in Arabic or English.
 - 🌐 **Help with translation**: the interface's text is in the [translation files](locales).
 - 📣 **Tell others about Zajil**, and share the [site](https://zajil.by-wow.com/en/).
+
+## Palestine first, then the causes of the Muslims
+
+Zajil is Arabic first, and it does not forget its people. **Palestine is our first cause**: our people in Gaza and the West Bank face killing, displacement, hunger and cold, and supporting them is a duty that does not wait. If you can, donate; if you cannot, share and pray for them, and do not stop speaking about them.
+
+- 🇵🇸 **[UNRWA — Gaza Emergency Appeal](https://donate.unrwa.org/int/en/gaza?context_form_id=form_5a33ce9248c908ccc7e16354bc66b2f526125e04_668e965839e7f2.99205623)**: water, food, healthcare and shelter for Palestine refugees in Gaza; its Zakat reaches those entitled to it in full.
+- 🇵🇸 **[Palestine Children's Relief Fund (PCRF)](https://www.pcrf.net/donate)**: treatment, surgery and relief for the children of Palestine, including Gaza's child amputees and orphans.
+- 🇵🇸 **[Medical Aid for Palestinians (MAP)](https://www.map.org.uk/frequently-asked-questions/)**: support for hospitals and medical teams in Gaza, the West Bank and the refugee camps in Lebanon.
+
+Then we do not forget the other main causes of the Muslims at this time:
+
+- 🇸🇩 **Sudan**: the world's largest displacement and hunger crisis today — [Islamic Relief's Sudan appeal](https://www.islamic-relief.org.uk/where-we-work/country/sudan/).
+- 🇾🇪 **Yemen**: millions of children face hunger and disease — [UNICEF's Yemen appeal](https://www.unicef.org.uk/donate/yemen/).
+- **The Rohingya**: more than a million refugees in camps in Bangladesh after fleeing persecution in Myanmar — [UNHCR's Rohingya appeal](https://donate.unhcr.org/asia/en-as/rohingya-emergency).
+
+These are external links only: Zajil collects no donations, passes no money, and does not track who clicks them. Always check you are on the organisation's official site before donating.
 
 ## What Zajil will not do
 
