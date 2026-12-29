@@ -7,6 +7,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -14,29 +15,27 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Update Rust lockfiles
+      - name: Update desktop Tauri lockfile
+        env:
+          RUSTUP_TOOLCHAIN: stable
         run: |
-          cargo update -p curve25519-dalek -p serde_json -p url || true
-          cargo update --manifest-path apps/desktop/src-tauri/Cargo.toml -p curve25519-dalek -p serde_json -p url || true
-          grep -A1 'name = "serde_json"' Cargo.lock apps/desktop/src-tauri/Cargo.lock || true
-          grep -A1 'name = "url"' Cargo.lock apps/desktop/src-tauri/Cargo.lock || true
-          grep -A1 'name = "curve25519-dalek"' Cargo.lock apps/desktop/src-tauri/Cargo.lock || true
-      - name: Update desktop npm
-        working-directory: apps/desktop
-        run: |
-          npm install --package-lock-only --ignore-scripts vite@8.4.6
-          npm audit --audit-level=high || true
-      - name: Update extension npm
+          cargo update --manifest-path apps/desktop/src-tauri/Cargo.toml -p serde_json -p url
+          grep -A1 'name = "serde_json"' apps/desktop/src-tauri/Cargo.lock
+          grep -A1 'name = "url"' apps/desktop/src-tauri/Cargo.lock
+      - name: Override parse5 in extension and verify linter
         working-directory: apps/extension
         run: |
-          npm install --package-lock-only --ignore-scripts addons-linter@10.18.0
-          npm audit fix --package-lock-only --ignore-scripts || true
+          npm pkg set overrides.parse5=8.1.1
+          npm install --package-lock-only --ignore-scripts
           npm audit --audit-level=high || true
+          npm ci --ignore-scripts
+          npm run build
+          npm run lint
       - name: Commit and push
         run: |
           git config user.name "MohammedMehdiTBER"
           git config user.email "78225592+MohammedMehdiTBER@users.noreply.github.com"
-          git add Cargo.lock apps/desktop/src-tauri/Cargo.lock apps/desktop/package.json apps/desktop/package-lock.json apps/extension/package.json apps/extension/package-lock.json
+          git add apps/desktop/src-tauri/Cargo.lock apps/extension/package.json apps/extension/package-lock.json
           git diff --cached --stat
-          git commit -m "fix(deps): update packages flagged by cargo-deny and npm audit"
+          git commit -m "fix(deps): update Tauri lockfile and override parse5 to 8.1.1"
           git push origin fix/dependency-advisories
