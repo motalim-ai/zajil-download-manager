@@ -7,6 +7,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Fixed
+
+- **CI advisory checks pass again**: `curve25519-dalek`, `serde_json` and `url` updated in both Cargo lockfiles (RustSec advisories), `vite` updated in the desktop app (critical npm advisory), and the extension's `addons-linter` updated with `parse5` overridden to 8.1.1. The remaining `domutils` advisories in the linter's cheerio tree have no compatible fixed release yet, so they are named temporary exceptions in `apps/extension/scripts/audit.mjs`. Dependabot now also watches the extension's npm packages, which it did not before.
+
 ## [1.2.4] - 2026-11-11
 
 Fixes, most of them reported or sent by users and contributors during the stability period of 1.2.x. Four came from @MohammedMehdiTBER's review of the desktop app on the three systems (#369, #371, #379, #380).
