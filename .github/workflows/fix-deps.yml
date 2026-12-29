@@ -1,6 +1,7 @@
 name: fix-deps (temporary)
 on:
-  workflow_dispatch:
+  push:
+    branches: [fix/dependency-advisories]
 permissions:
   contents: write
 jobs:
