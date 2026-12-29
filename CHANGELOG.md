@@ -7,6 +7,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Fixed
+
+- **Windows and Linux menu access letters are underlined only while Alt is held or keyboard navigation is active**; idle menu labels stay clean, Arabic menu names keep their shape, and the Alt shortcuts remain available.
+
 ## [1.2.4] - 2026-11-11
 
 Fixes, most of them reported or sent by users and contributors during the stability period of 1.2.x. Four came from @MohammedMehdiTBER's review of the desktop app on the three systems (#369, #371, #379, #380).
