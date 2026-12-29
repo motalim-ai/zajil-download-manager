@@ -25,9 +25,13 @@ updates:
     groups:
       cargo:
         update-types: [minor, patch]
-  # The desktop app's npm packages (M4).
+  # The desktop app's and the browser extension's npm packages (M4).
+  # The extension was missing here, which is how its lint tooling
+  # drifted into failing npm audit advisories unnoticed.
   - package-ecosystem: npm
-    directory: /apps/desktop
+    directories:
+      - /apps/desktop
+      - /apps/extension
     schedule:
       interval: weekly
     commit-message:

@@ -752,7 +752,7 @@ jobs:
       - name: Licenses and advisories of npm packages
         run: |
           node ../desktop/scripts/check-licenses.mjs
-          npm audit --audit-level=high
+          node scripts/audit.mjs
       - name: Types (checkJs)
         run: npm run check
       - name: Tests

@@ -11,9 +11,12 @@
     "lint": "addons-linter dist/firefox"
   },
   "devDependencies": {
-    "addons-linter": "10.14.0",
+    "addons-linter": "^10.18.0",
     "playwright-core": "1.63.0",
     "typescript": "6.0.3",
     "vitest": "5.0.5"
+  },
+  "overrides": {
+    "parse5": "8.1.1"
   }
 }
